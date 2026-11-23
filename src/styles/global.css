@@ -56,6 +56,16 @@
   --breakpoint-mobile: 600px;
 }
 
+/* Dark theme: follows the visitor's system setting (e.g. macOS/iOS "Auto" switches at night) */
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --bg-l: 9%;
+    --color-border: hsl(var(--bg-h) var(--bg-s) calc(var(--bg-l) + 12%));
+    --color-selection-bg: hsl(var(--bg-h) var(--bg-s) calc(var(--bg-l) + 20%));
+  }
+}
+
 
 body {
   font-family: 'IBM Plex Mono', monospace;
