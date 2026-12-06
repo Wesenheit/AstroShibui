@@ -1,5 +1,6 @@
 ---
 import BaseLayout from "./BaseLayout.astro";
+import "katex/dist/katex.min.css";
 
 const {
     title,
@@ -18,14 +19,14 @@ const formattedDate = date
     : null;
 ---
 
-<BaseLayout title={title} suptitle={suptitle} date={date}>
+<BaseLayout title={title} suptitle={suptitle} date={date} wide>
     {show_title && (
         <>
             <h2 class="text-xl font-medium tracking-tight">{long_title}</h2>
             <br />
         </>
     )}
-    <div class="prose">
+    <div class="prose dark:prose-invert max-w-none">
         <slot />
     </div>
 </BaseLayout>

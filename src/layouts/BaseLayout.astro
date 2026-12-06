@@ -8,8 +8,9 @@ interface Props {
     date: date;
     suptitle?: string;
     showHeader?: boolean;
+    wide?: boolean;
 }
-const { title, date, suptitle, showHeader = true } = Astro.props;
+const { title, date, suptitle, showHeader = true, wide = false } = Astro.props;
 const formattedDate = date ? date.slice(0, 10) : null;
 const isRoot = Astro.url.pathname === "/";
 ---
@@ -21,10 +22,10 @@ const isRoot = Astro.url.pathname === "/";
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <title>{isRoot ? 'Mateusz Kapusta' : `${title} | Mateusz Kapusta`}</title>
     </head>
-    <body class="bg-white text-slate-900 font-mono selection:bg-slate-200">
+    <body class="bg-white text-slate-900 font-mono selection:bg-slate-200 dark:selection:bg-slate-700">
         {showHeader && <Header title={title} suptitle={suptitle} head />}
 
-        <main class="max-w-2xl mx-auto px-4 py-8">
+        <main class={`${wide ? "max-w-3xl" : "max-w-2xl"} mx-auto px-4 py-8`}>
             <slot /> <!-- Variant content injection point -->
             <p class="text-base font-extralight mt-12">{formattedDate}</p>
         </main>

@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" role="img" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif"><title>Three float16 numbers</title><desc>Sign, 5-bit exponent and 10-bit mantissa of three float16 values, each with its own exponent.</desc>
+<style>
+.bg{fill:#ffffff} .tx{fill:#1f2328} .mu{fill:#6b7280} .ln{stroke:#d0d7de}
+.sg{fill:#d6336c} .ex{fill:#7c4dff} .ma{fill:#2f6fde} .im{fill:#2f6fde}
+.sgf{fill:#d6336c1f;stroke:#d6336c} .exf{fill:#7c4dff1f;stroke:#7c4dff} .maf{fill:#2f6fde1f;stroke:#2f6fde}
+.imf{fill:none;stroke:#2f6fde;stroke-dasharray:3 2}
+.c1{fill:#2f6fde} .c2{fill:#e8890c} .c3{fill:#1a9e6b}
+.c1f{fill:#2f6fde1f;stroke:#2f6fde} .c2f{fill:#e8890c1f;stroke:#e8890c} .c3f{fill:#1a9e6b1f;stroke:#1a9e6b}
+.c1b{fill:#2f6fde0d} .c2b{fill:#e8890c0d} .c3b{fill:#1a9e6b0d}
+.on{fill:#ffffff} .zs{fill:none;stroke:#9aa3ad;stroke-dasharray:3 2} .zt{fill:#9aa3ad}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+@media (prefers-color-scheme: dark){
+.bg{fill:#0f1115} .tx{fill:#e6e8eb} .mu{fill:#9aa3ad} .ln{stroke:#30363d}
+.sg{fill:#ff6b9a} .ex{fill:#a78bfa} .ma{fill:#6aa0ff} .im{fill:#6aa0ff}
+.sgf{fill:#ff6b9a26;stroke:#ff6b9a} .exf{fill:#a78bfa26;stroke:#a78bfa} .maf{fill:#6aa0ff26;stroke:#6aa0ff}
+.imf{stroke:#6aa0ff}
+.c1{fill:#6aa0ff} .c2{fill:#ffaa3b} .c3{fill:#3fcf95}
+.c1f{fill:#6aa0ff26;stroke:#6aa0ff} .c2f{fill:#ffaa3b26;stroke:#ffaa3b} .c3f{fill:#3fcf9526;stroke:#3fcf95}
+.c1b{fill:#6aa0ff12} .c2b{fill:#ffaa3b12} .c3b{fill:#3fcf9512}
+.on{fill:#0f1115} .zs{stroke:#59616b} .zt{fill:#59616b}
+}
+</style>
+<rect class="bg" width="900" height="300" rx="12"/>
+<text x="40" y="40" font-size="17" font-weight="650" class="tx">Three float16 numbers — each carries its own exponent</text>
+<text x="40" y="62" font-size="13" class="mu">1 sign bit · 5 exponent bits (bias 15) · 10 stored mantissa bits + 1 implicit leading 1 = 11 significant bits</text>
+<text x="212.0" y="104" text-anchor="middle" font-size="12" class="sg">sign</text>
+<text x="303.0" y="104" text-anchor="middle" font-size="12" class="ex">exponent</text>
+<text x="393.0" y="104" text-anchor="middle" font-size="12" class="ma">1.</text>
+<text x="536.0" y="104" text-anchor="middle" font-size="12" class="ma">mantissa (precision)</text>
+<text x="40" y="138" font-size="15" font-weight="600" class="tx mono">+13.2734</text>
+<rect x="200" y="118" width="24" height="30" rx="3" class="sgf"/>
+<text x="212.0" y="138" text-anchor="middle" font-size="14" font-weight="600" class="tx mono">0</text>
+<rect x="238" y="118" width="24" height="30" rx="3" class="exf"/>
+<text x="250.0" y="138" text-anchor="middle" font-size="14" font-weight="600" class="tx mono">1</text>
+<rect x="264" y="118" width="24" height="30" rx="3" class="exf"/>
+<text x="276.0" y="138" text-anchor="middle" font-size="14" font-weight="600" class="tx mono">0</text>
+<rect x="290" y="118" width="24" height="30" rx="3" class="exf"/>
+<text x="302.0" y="138" text-anchor="middle" font-size="14" font-weight="600" class="tx mono">0</text>
+<rect x="316" y="118" width="24" height="30" rx="3" class="exf"/>
+<text x="328.0" y="138" text-anchor="middle" font-size="14" font-weight="600" class="tx mono">1</text>
+<rect x="342" y="118" width="24" height="30" rx="3" class="exf"/>
+<text x="354.0" y="138" text-anchor="middle" font-size="14" font-weight="600" class="tx mono">0</text>
+<rect x="380" y="118" width="24" height="30" rx="3" class="imf"/>
+<text x="392.0" y="138" text-anchor="middle" font-size="14" font-weight="600" class="ma mono">1</text>
+<rect x="406" y="118" width="24" height="30" rx="3" class="maf"/>
+<text x="418.0" y="138" text-anchor="middle" font-size="14" font-weight="600" class="tx mono">1</text>
+<rect x="432" y="118" width="24" height="30" rx="3" class="maf"/>
+<text x="444.0" y="138" text-anchor="middle" font-size="14" font-weight="600" class="tx mono">0</text>
+<rect x="458" y="118" width="24" height="30" rx="3" class="maf"/>
+<text x="470.0" y="138" text-anchor="middle" font-size="14" font-weight="600" class="tx mono">1</text>
+<rect x="484" y="118" width="24" height="30" rx="3" class="maf"/>
+<text x="496.0" y="138" text-anchor="middle" font-size="14" font-weight="600" class="tx mono">0</text>
+<rect x="510" y="118" width="24" height="30" rx="3" class="maf"/>
+<text x="522.0" y="138" text-anchor="middle" font-size="14" font-weight="600" class="tx mono">1</text>
+<rect x="536" y="118" width="24" height="30" rx="3" class="maf"/>
+<text x="548.0" y="138" text-anchor="middle" font-size="14" font-weight="600" class="tx mono">0</text>
+<rect x="562" y="118" width="24" height="30" rx="3" class="maf"/>
+<text x="574.0" y="138" text-anchor="middle" font-size="14" font-weight="600" class="tx mono">0</text>
+<rect x="588" y="118" width="24" height="30" rx="3" class="maf"/>
+<text x="600.0" y="138" text-anchor="middle" font-size="14" font-weight="600" class="tx mono">0</text>
+<rect x="614" y="118" width="24" height="30" rx="3" class="maf"/>
+<text x="626.0" y="138" text-anchor="middle" font-size="14" font-weight="600" class="tx mono">1</text>
+<rect x="640" y="118" width="24" height="30" rx="3" class="maf"/>
+<text x="652.0" y="138" text-anchor="middle" font-size="14" font-weight="600" class="tx mono">1</text>
+<text x="686" y="138" font-size="15" class="tx"><tspan class="sg">+</tspan><tspan class="ma mono">1.659179688</tspan> × 2<tspan class="ex" font-size="13" dy="-7">³</tspan></text>
+<text x="40" y="188" font-size="15" font-weight="600" class="tx mono">−0.813477</text>
+<rect x="200" y="168" width="24" height="30" rx="3" class="sgf"/>
+<text x="212.0" y="188" text-anchor="middle" font-size="14" font-weight="600" class="tx mono">1</text>
+<rect x="238" y="168" width="24" height="30" rx="3" class="exf"/>
+<text x="250.0" y="188" text-anchor="middle" font-size="14" font-weight="600" class="tx mono">0</text>
+<rect x="264" y="168" width="24" height="30" rx="3" class="exf"/>
+<text x="276.0" y="188" text-anchor="middle" font-size="14" font-weight="600" class="tx mono">1</text>
+<rect x="290" y="168" width="24" height="30" rx="3" class="exf"/>
+<text x="302.0" y="188" text-anchor="middle" font-size="14" font-weight="600" class="tx mono">1</text>
+<rect x="316" y="168" width="24" height="30" rx="3" class="exf"/>
+<text x="328.0" y="188" text-anchor="middle" font-size="14" font-weight="600" class="tx mono">1</text>
+<rect x="342" y="168" width="24" height="30" rx="3" class="exf"/>
+<text x="354.0" y="188" text-anchor="middle" font-size="14" font-weight="600" class="tx mono">0</text>
+<rect x="380" y="168" width="24" height="30" rx="3" class="imf"/>
+<text x="392.0" y="188" text-anchor="middle" font-size="14" font-weight="600" class="ma mono">1</text>
+<rect x="406" y="168" width="24" height="30" rx="3" class="maf"/>
+<text x="418.0" y="188" text-anchor="middle" font-size="14" font-weight="600" class="tx mono">1</text>
+<rect x="432" y="168" width="24" height="30" rx="3" class="maf"/>
+<text x="444.0" y="188" text-anchor="middle" font-size="14" font-weight="600" class="tx mono">0</text>
+<rect x="458" y="168" width="24" height="30" rx="3" class="maf"/>
+<text x="470.0" y="188" text-anchor="middle" font-size="14" font-weight="600" class="tx mono">1</text>
+<rect x="484" y="168" width="24" height="30" rx="3" class="maf"/>
+<text x="496.0" y="188" text-anchor="middle" font-size="14" font-weight="600" class="tx mono">0</text>
+<rect x="510" y="168" width="24" height="30" rx="3" class="maf"/>
+<text x="522.0" y="188" text-anchor="middle" font-size="14" font-weight="600" class="tx mono">0</text>
+<rect x="536" y="168" width="24" height="30" rx="3" class="maf"/>
+<text x="548.0" y="188" text-anchor="middle" font-size="14" font-weight="600" class="tx mono">0</text>
+<rect x="562" y="168" width="24" height="30" rx="3" class="maf"/>
+<text x="574.0" y="188" text-anchor="middle" font-size="14" font-weight="600" class="tx mono">0</text>
+<rect x="588" y="168" width="24" height="30" rx="3" class="maf"/>
+<text x="600.0" y="188" text-anchor="middle" font-size="14" font-weight="600" class="tx mono">0</text>
+<rect x="614" y="168" width="24" height="30" rx="3" class="maf"/>
+<text x="626.0" y="188" text-anchor="middle" font-size="14" font-weight="600" class="tx mono">1</text>
+<rect x="640" y="168" width="24" height="30" rx="3" class="maf"/>
+<text x="652.0" y="188" text-anchor="middle" font-size="14" font-weight="600" class="tx mono">0</text>
+<text x="686" y="188" font-size="15" class="tx"><tspan class="sg">−</tspan><tspan class="ma mono">1.626953125</tspan> × 2<tspan class="ex" font-size="13" dy="-7">⁻¹</tspan></text>
+<text x="40" y="238" font-size="15" font-weight="600" class="tx mono">+0.071228</text>
+<rect x="200" y="218" width="24" height="30" rx="3" class="sgf"/>
+<text x="212.0" y="238" text-anchor="middle" font-size="14" font-weight="600" class="tx mono">0</text>
+<rect x="238" y="218" width="24" height="30" rx="3" class="exf"/>
+<text x="250.0" y="238" text-anchor="middle" font-size="14" font-weight="600" class="tx mono">0</text>
+<rect x="264" y="218" width="24" height="30" rx="3" class="exf"/>
+<text x="276.0" y="238" text-anchor="middle" font-size="14" font-weight="600" class="tx mono">1</text>
+<rect x="290" y="218" width="24" height="30" rx="3" class="exf"/>
+<text x="302.0" y="238" text-anchor="middle" font-size="14" font-weight="600" class="tx mono">0</text>
+<rect x="316" y="218" width="24" height="30" rx="3" class="exf"/>
+<text x="328.0" y="238" text-anchor="middle" font-size="14" font-weight="600" class="tx mono">1</text>
+<rect x="342" y="218" width="24" height="30" rx="3" class="exf"/>
+<text x="354.0" y="238" text-anchor="middle" font-size="14" font-weight="600" class="tx mono">1</text>
+<rect x="380" y="218" width="24" height="30" rx="3" class="imf"/>
+<text x="392.0" y="238" text-anchor="middle" font-size="14" font-weight="600" class="ma mono">1</text>
+<rect x="406" y="218" width="24" height="30" rx="3" class="maf"/>
+<text x="418.0" y="238" text-anchor="middle" font-size="14" font-weight="600" class="tx mono">0</text>
+<rect x="432" y="218" width="24" height="30" rx="3" class="maf"/>
+<text x="444.0" y="238" text-anchor="middle" font-size="14" font-weight="600" class="tx mono">0</text>
+<rect x="458" y="218" width="24" height="30" rx="3" class="maf"/>
+<text x="470.0" y="238" text-anchor="middle" font-size="14" font-weight="600" class="tx mono">1</text>
+<rect x="484" y="218" width="24" height="30" rx="3" class="maf"/>
+<text x="496.0" y="238" text-anchor="middle" font-size="14" font-weight="600" class="tx mono">0</text>
+<rect x="510" y="218" width="24" height="30" rx="3" class="maf"/>
+<text x="522.0" y="238" text-anchor="middle" font-size="14" font-weight="600" class="tx mono">0</text>
+<rect x="536" y="218" width="24" height="30" rx="3" class="maf"/>
+<text x="548.0" y="238" text-anchor="middle" font-size="14" font-weight="600" class="tx mono">0</text>
+<rect x="562" y="218" width="24" height="30" rx="3" class="maf"/>
+<text x="574.0" y="238" text-anchor="middle" font-size="14" font-weight="600" class="tx mono">1</text>
+<rect x="588" y="218" width="24" height="30" rx="3" class="maf"/>
+<text x="600.0" y="238" text-anchor="middle" font-size="14" font-weight="600" class="tx mono">1</text>
+<rect x="614" y="218" width="24" height="30" rx="3" class="maf"/>
+<text x="626.0" y="238" text-anchor="middle" font-size="14" font-weight="600" class="tx mono">1</text>
+<rect x="640" y="218" width="24" height="30" rx="3" class="maf"/>
+<text x="652.0" y="238" text-anchor="middle" font-size="14" font-weight="600" class="tx mono">1</text>
+<text x="686" y="238" font-size="15" class="tx"><tspan class="sg">+</tspan><tspan class="ma mono">1.139648438</tspan> × 2<tspan class="ex" font-size="13" dy="-7">⁻⁴</tspan></text>
+<text x="40" y="276" font-size="12" class="mu">Dashed cell = implicit leading 1 (not stored). The exponents differ: 2³, 2⁻¹, 2⁻⁴.</text>
+</svg>
